@@ -1,53 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Door County Creamery | Product Shop</title>
+
     <link rel="stylesheet" href="stylesheet.css">
 </head>
+
 <body>
 
-    <div id="product-card-1" class="product-card">
-    <div class="product-photo-wrapper">
-     <img src="Aged_Chedder.jpg" alt="Aged Cheddar Cheese" width="300" height="300">
-    </div>
+    <header class="page-header">
+        <h1>Door County Creamery</h1>
+        <p>Discover the flavors of Door County, Wisconsin.</p>
+    </header>
 
-    <div class="product-body">
-        <h2>Aged Cheddar Cheese</h2>
+    <main>
+        <section class="product-container" aria-label="Featured products">
 
-        <p class="product-price">$8.50</p>
+            <!-- Product Card 1: Aged Cheddar -->
+            <article id="product-card-1" class="product-card">
 
-        <p class="product-description">Description of the product</p>
+                <div class="product-photo-wrapper">
+                    <img src="Aged_Chedder.jpg"
+                         alt="Aged cheddar cheese"
+                         width="300"
+                         height="300">
+                </div>
 
-        <button type="button" class="add-to-cart">Add to Cart!</button>
-    </div> 
+                <div class="product-body">
+                    <h2>Aged Cheddar Cheese</h2>
 
-    <div id="product-card-2" class="product-card">
-    <div class="product-photo-wrapper">
-     <img src="Cherry_Perserve.jpg" alt="Cherry Preserve" width="300" height="300">
-    </div>
-    
-    <div class="product-body">
-        <h2>Cherry Preserve</h2>
+                    <p class="product-price">$8.50</p>
 
-        <p class="product-price">$5.00</p>
+                    <p class="product-description">
+                        Enjoy the rich, creamy flavor of aged cheddar, perfect for snacking, sandwiches, and cheese boards.
+                    </p>
 
-        <p class="product-description">Description of the product</p>
+                    <button type="button" class="add-to-cart">
+                        Add Aged Cheddar to Cart
+                    </button>
+                </div>
 
-        <button type="button" class="add-to-cart">Add to Cart!</button>
-    </div>
+            </article>
 
-    <div id="product-card-3" class="product-card">
-    <div class="product-photo-wrapper">
-        <img src="Cherry_Wine.jpg" alt="Cherry Wine" width="300" height="300">
-    </div>   
-        
-    <div class="product-body"
-        <h2>Cherry Wine</h2>
-        <p class="product-price">$12.00</p>
-        <p class="product-description">Description of the product</p>    
-    <button type="button" class="add-to-cart">Add to Cart!</button>
-    </div>
+            <!-- Product Card 2: Cherry Preserves -->
+            <article id="product-card-2" class="product-card">
+
+                <div class="product-photo-wrapper">
+                    <img src="Cherry_Perserve.jpg"
+                         alt="Jar of cherry preserves"
+                         width="300"
+                         height="300">
+                </div>
+
+                <div class="product-body">
+                    <h2>Cherry Preserves</h2>
+
+                    <p class="product-price">$5.00</p>
+
+                    <p class="product-description">
+                        Sweet, flavorful cherry preserves made for toast, pastries, desserts, and your favorite snacks.
+                    </p>
+
+                    <button type="button" class="add-to-cart">
+                        Add Cherry Preserves to Cart
+                    </button>
+                </div>
+
+            </article>
+
+            <!-- Product Card 3: Cherry Wine -->
+            <article id="product-card-3" class="product-card">
+
+                <div class="product-photo-wrapper">
+                    <img src="Cherry_Wine.jpg"
+                         alt="Bottle of Door County cherry wine"
+                         width="300"
+                         height="300">
+                </div>
+
+                <div class="product-body">
+                    <h2>Cherry Wine</h2>
+
+                    <p class="product-price">$12.00</p>
+
+                    <p class="product-description">
+                        Experience the fruity character of cherry wine, inspired by Door County's distinctive flavors.
+                    </p>
+
+                    <button type="button" class="add-to-cart">
+                        Add Cherry Wine to Cart
+                    </button>
+                </div>
+
+            </article>
+
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <p>&copy; 2026 Door County Creamery. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>
