@@ -1,10 +1,3 @@
-
-/* =========================================
-   Wisconsin Lighthouses
-   Advanced Selectors Challenge - LP4
-   ========================================= */
-
-/* Custom heading font */
 @font-face {
     font-family: "CoastalDisplay";
     src: url("coastal-display.woff2") format("woff2");
@@ -12,8 +5,6 @@
     font-style: normal;
     font-display: swap;
 }
-
-/* Global reset */
 *,
 *::before,
 *::after {
@@ -31,8 +22,6 @@ body {
     color: #263b4a;
     line-height: 1.7;
 }
-
-/* Header and navigation */
 body > header {
     padding: 55px 20px 35px;
     text-align: center;
@@ -58,8 +47,6 @@ header > p {
     color: #35596b;
     font-size: 1.1rem;
 }
-
-/* Navigation links */
 nav {
     display: flex;
     justify-content: center;
@@ -87,7 +74,6 @@ nav a:focus-visible {
     transform: translateY(-3px);
 }
 
-/* Main content */
 main {
     width: min(100% - 40px, 1050px);
     margin: 40px auto;
@@ -103,7 +89,6 @@ main > section {
     scroll-margin-top: 20px;
 }
 
-/* Section headings */
 section h2 {
     margin-top: 0;
     padding-bottom: 12px;
@@ -118,14 +103,12 @@ section h2::before {
     color: #77aabb;
 }
 
-/* Adjacent sibling selector */
 section h2 + p {
     color: #376b80;
     font-size: 1.12rem;
     font-weight: 600;
 }
 
-/* Lighthouse article cards */
 section article {
     margin: 25px 0;
     padding: 22px;
@@ -135,8 +118,6 @@ section article {
     transition: box-shadow 0.25s ease,
                 transform 0.25s ease;
 }
-
-/* Pseudo-class: alternating article backgrounds */
 section article:nth-child(even) {
     background-color: #f7f9fc;
 }
@@ -145,8 +126,6 @@ section article:hover {
     transform: translateY(-3px);
     box-shadow: 0 7px 18px rgba(30, 65, 85, 0.12);
 }
-
-/* Lighthouse titles */
 article h3 {
     margin-top: 0;
     color: #24566e;
@@ -154,7 +133,6 @@ article h3 {
     font-size: 1.5rem;
 }
 
-/* Lighthouse images */
 article img {
     display: block;
     width: 100%;
@@ -165,7 +143,6 @@ article img {
     border: 3px solid white;
 }
 
-/* Downloadable PDF link - attribute selector */
 a[href$=".pdf"] {
     color: #176b88;
     font-weight: bold;
@@ -182,7 +159,6 @@ a[href$=".pdf"]:hover {
     color: #c05b35;
 }
 
-/* General links */
 a {
     transition: color 0.2s ease;
 }
@@ -191,7 +167,7 @@ a:hover {
     color: #c05b35;
 }
 
-/* Table styling */
+
 table {
     width: 100%;
     margin-top: 20px;
@@ -226,7 +202,6 @@ tbody tr:hover {
     background-color: #dceef7;
 }
 
-/* Newsletter form */
 form {
     max-width: 600px;
     margin-top: 20px;
@@ -278,7 +253,6 @@ button:focus-visible {
     transform: translateY(-2px);
 }
 
-/* Keyboard accessibility */
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
@@ -287,7 +261,6 @@ select:focus-visible {
     outline-offset: 4px;
 }
 
-/* Highlight section when targeted by navigation */
 section:target {
     border: 2px solid #77aabb;
     background-color: #f3faff;
@@ -304,7 +277,6 @@ section:target {
     }
 }
 
-/* Footer */
 body > footer {
     padding: 28px 20px;
     background-color: #183c52;
@@ -321,7 +293,6 @@ footer a:hover {
     color: white;
 }
 
-/* Responsive layout */
 @media (max-width: 600px) {
     body > header {
         padding: 35px 15px;
@@ -355,7 +326,6 @@ footer a:hover {
     }
 }
 
-/* Respect reduced-motion preferences */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
