@@ -1,10 +1,3 @@
-/* ==========================================================================
-   Wisconsin State Fair — Schedule page
-   Fixed-width starter stylesheet — this is the "before" version.
-   Your job: convert this to a fully responsive, mobile-first, Flexbox
-   layout. See the LP5 Formative Lab instructions for exact requirements.
-   ========================================================================== */
-
 body {
   margin: 0;
   font-family: 'Segoe UI', Arial, sans-serif;
@@ -12,8 +5,7 @@ body {
   background: #faf6ef;
 }
 
-/* Fixed pixel width — does not adapt to any screen size. */
-.page {
+{
   width: 960px;
   margin: 0 auto;
   background: #fff;
@@ -27,7 +19,6 @@ body {
 }
 
 .logo {
-  /* Fixed pixel width on an image — will overflow on small screens. */
   width: 120px;
 }
 
@@ -54,7 +45,6 @@ body {
   margin-right: 24px;
 }
 
-/* Two fixed-width columns using float — not responsive, and not Flexbox. */
 .layout {
   width: 960px;
   overflow: hidden;
@@ -91,8 +81,6 @@ body {
   font-size: 16px;
 }
 
-/* Fixed pixel width on content images — will overflow at small
-   viewport widths instead of scaling down. */
 .feature-img {
   width: 600px;
   border-radius: 6px;
