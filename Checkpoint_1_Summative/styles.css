@@ -15,7 +15,7 @@
   --content: 1120px;
 }
 
-* {
+{
   box-sizing: border-box;
 }
 
@@ -41,8 +41,6 @@ a {
   color: inherit;
 }
 
-/* SKIP LINK */
-
 .skip-link {
   position: absolute;
   z-index: 100;
@@ -58,8 +56,6 @@ a {
 .skip-link:focus {
   transform: translateY(0);
 }
-
-/* HEADER */
 
 .site-header {
   position: relative;
@@ -139,8 +135,6 @@ a:focus-visible {
   border-radius: 3px;
 }
 
-/* BUTTONS */
-
 .button {
   display: inline-flex;
   align-items: center;
@@ -175,10 +169,6 @@ a:focus-visible {
   padding: 0.6rem 1rem;
   font-size: 0.68rem;
 }
-
-/* HERO SECTION
-   Text and neon sign are separate side-by-side elements.
-*/
 
 .hero {
   display: grid;
@@ -271,14 +261,10 @@ a:focus-visible {
   gap: 1.8rem;
 }
 
-/* SECTION WIDTH */
-
 .section-wrap {
   width: min(calc(100% - 48px), var(--content));
   margin: 0 auto;
 }
-
-/* OUR STORY SECTION */
 
 .intro {
   display: grid;
@@ -361,8 +347,6 @@ a:focus-visible {
   letter-spacing: 0.12em;
 }
 
-/* COCKTAIL SECTION */
-
 .cocktail-band {
   position: relative;
   display: grid;
@@ -441,8 +425,6 @@ a:focus-visible {
   background: rgba(213, 166, 76, 0.13);
 }
 
-/* DECORATIVE CIRCLES */
-
 .orbit {
   position: absolute;
   z-index: 0;
@@ -467,8 +449,6 @@ a:focus-visible {
   border-color: rgba(213, 166, 76, 0.2);
   animation: slow-turn 26s linear infinite reverse;
 }
-
-/* FAVORITES SECTION */
 
 .favorites {
   padding-top: 7.5rem;
@@ -572,8 +552,6 @@ a:focus-visible {
   background: var(--gold);
 }
 
-/* VISIT SECTION */
-
 .visit {
   position: relative;
   overflow: hidden;
@@ -610,8 +588,6 @@ a:focus-visible {
   font-size: 0.7rem;
 }
 
-/* FOOTER */
-
 .site-footer {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -647,8 +623,6 @@ a:focus-visible {
   text-align: center;
 }
 
-/* CSS KEYFRAME ANIMATIONS */
-
 @keyframes rise-in {
   from {
     opacity: 0;
@@ -671,8 +645,6 @@ a:focus-visible {
   }
 }
 
-/* REDUCED MOTION ACCESSIBILITY */
-
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -683,8 +655,6 @@ a:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
-
-/* TABLET RESPONSIVE LAYOUT */
 
 @media (max-width: 800px) {
   .header-inner {
@@ -757,8 +727,6 @@ a:focus-visible {
     grid-template-columns: 1fr 1fr;
   }
 }
-
-/* MOBILE RESPONSIVE LAYOUT */
 
 @media (max-width: 540px) {
   .header-inner,
