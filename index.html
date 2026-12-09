@@ -1,74 +1,102 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Wisconsin Cheese Curd Festival</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student CSS3 showcase page for a fictional Wisconsin supper club.">
+  <title>The Northwood Room - Supper Club</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header>
-    <h1>Wisconsin Cheese Curd Festival</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="events.html" id="nav-events-link">Events</a></li>
-        <!-- Hide tickets page, it doesn't work --!>
-        <!--li><a href="tickets.html">Tickets</a></li--!>
-      </ul>
-    </nav>
+  <header class="site-header" id="home">
+    <div class="header-content">
+      <a class="logo" href="#home">The Northwood <span>Room</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#food">Favorites</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
-      <h2>Come Hungry. Leave Squeaky.</h2>
-      <p>Three days of fried curds, cheese-carving contests, and Wisconsin's biggest dairy celebration — right here at the fairgrounds.</p>
-    <!-- Image taken from https://www.fermentingforfoodies.com/squeaky-cheese-curds/-->
-     <img src="curds.jpg" alt="bowl of cheese curds">
-    </section>
-
-    <section class="about">
-      <h2>About the Festival</h2>
-      <p>Every August, thousands of visitors gather to celebrate the food Wisconsin is famous for. This year's festival features over 40 vendors, live music, and the return of the Curd Toss competition.</p>
-
-      <div class="highlights">
-        <h3>Festival Highlights</h3>
-        <ul>
-          <li>Fried Cheese Curd Cook-Off</li>
-          <li>Live Polka Stage
-          <li>Kids' Cheese-Making Workshop</li>
-          <li>Curd Toss Championship</li>
-        </ul>
+      <div class="hero-text">
+        <p class="small-heading">A Wisconsin supper club</p>
+        <h1>Good food and <span>good memories.</span></h1>
+        <p>Welcome to The Northwood Room, a cozy place inspired by the classic Wisconsin supper club. Come in, relax, and enjoy the evening.</p>
+        <a class="button" href="#food">See our favorites</a>
+      </div>
+      <div class="hero-picture">
+        <!-- User-provided neon sign image. Keep this as a regular image, not a CSS background. -->
+        <img src="neon_sign.webp" alt="Colorful neon sign for a supper club">
       </div>
     </section>
 
-    <section class="vendors">
-      <h2>Featured Vendors</h2>
-      <div class="vendor-card">
-        <!-- Image from https://www.ellsworthcheese.com/visit/ellsworth/ -->
-        <img src="vendor1.png" alt="logo for cheese company">
-        <h3>Ellsworth Curd Co.</h3>
-        <p>Fresh-squeezed curds, fried to order.</p>
+    <section class="about section" id="about">
+      <div class="section-text">
+        <p class="small-heading">About the Northwood Room</p>
+        <h2>A place to slow down.</h2>
+        <p>Supper clubs are known for good meals, friendly service, and spending time with people. This page is a design concept that celebrates that feeling.</p>
+        <p>The Northwood Room is fictional, but the look is inspired by the warm dining rooms found throughout Wisconsin.</p>
       </div>
-      <div class="vendor-card">
-        <!-- TODO: Find Image for the vendor -->
-        <img src="vendor2.jpg" alt="dips and sauces">
-        <h3>Dairyland Dips</h3>
-        <p>Twelve dipping sauces. One perfect curd.</p>
+      <figure class="about-picture">
+        <img src="diningroom_interior.webp" alt="Warm restaurant dining room with wooden tables and hanging lights" loading="lazy">
+        <figcaption>A warm and welcoming dining room</figcaption>
+      </figure>
+    </section>
+
+    <section class="drink-section">
+      <div class="drink-picture">
+        <img src="cocktail.webp" alt="Classic cocktail in a glass with a citrus garnish" loading="lazy">
+      </div>
+      <div class="drink-text">
+        <p class="small-heading">A supper club favorite</p>
+        <h2>Something to sip.</h2>
+        <p>A classic drink is part of the supper club experience. This section features a cocktail photo and a little reminder to enjoy the moment.</p>
+        <a class="button button-light" href="#visit">Plan a visit</a>
       </div>
     </section>
 
-        <div>
-      <section class="cta">
-      <a href="tickets.html" class="btn">Get Tickets</a>
-      <a href="schedule.html" class="btn">View Schedule</a>
+    <section class="favorites section" id="food">
+      <div class="section-heading">
+        <p class="small-heading">From the menu</p>
+        <h2>Some familiar favorites</h2>
+        <p>Here are a few foods that fit the traditional supper club theme.</p>
+      </div>
+      <div class="cards">
+        <article class="food-card">
+          <h3>Friday Fish Fry</h3>
+          <p>A Wisconsin favorite served with classic sides.</p>
+          <a href="#visit">More information</a>
+        </article>
+        <article class="food-card">
+          <h3>Steak Dinner</h3>
+          <p>A hearty dinner that is great for a special night out.</p>
+          <a href="#visit">More information</a>
+        </article>
+        <article class="food-card">
+          <h3>Dessert</h3>
+          <p>A sweet treat to finish the evening.</p>
+          <a href="#visit">More information</a>
+        </article>
+      </div>
     </section>
-       </div>
+
+    <section class="visit-section" id="visit">
+      <p class="small-heading">Thanks for stopping by</p>
+      <h2>Make it a night to remember.</h2>
+      <p>This is a fictional restaurant website created for a CSS3 class assignment.</p>
+      <a class="button" href="mailto:hello@example.com?subject=Northwood%20Room">Contact</a>
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Wisconsin Cheese Curd Festival | Fairgrounds Rd, Wisconsin</p>
+  <footer class="site-footer">
+    <p>The Northwood Room | Student CSS3 Project</p>
+    <a href="#home">Back to top</a>
   </footer>
-
 </body>
 </html>
