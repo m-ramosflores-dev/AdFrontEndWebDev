@@ -1,84 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Wisconsin State Fair — Schedule</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wisconsin State Fair — Schedule</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <div class="page">
+    <div class="page">
 
-    <header class="site-header">
-      <img src="fair-logo.png" alt="Wisconsin State Fair logo" class="logo">
-      <h1>Wisconsin State Fair</h1>
-      <p class="tagline">11 Days of Cream Puffs, Livestock, and Midway Lights</p>
-    </header>
+        <header class="site-header">
 
-    <nav class="site-nav">
-      <a href="#">Home</a>
-      <a href="#">Schedule</a>
-      <a href="#">Tickets</a>
-      <a href="#">Map</a>
-    </nav>
+            <img src="Wi-State-Fair-Logo.png"
+                alt="Wisconsin State Fair logo"
+                class="logo"
+            >
 
-    <div class="layout">
+            <h1>Wisconsin State Fair</h1>
 
-      <main class="content">
-        <h2>Daily Schedule</h2>
+            <p class="tagline">
+                11 Days of Cream Puffs, Livestock, and Midway Lights
+            </p>
 
-        <div class="schedule-card">
-          <h3>Gates &amp; Grounds</h3>
-          <p>Gates open at 8:00 AM daily. Midway rides run 11:00 AM until close.</p>
+        </header>
+
+        <nav class="site-nav" aria-label="Main navigation">
+
+            <a href="#">Home</a>
+            <a href="#">Schedule</a>
+            <a href="#">Tickets</a>
+            <a href="#">Map</a>
+
+        </nav>
+
+        <div class="layout">
+
+            <main class="content">
+
+                <h2>Daily Schedule</h2>
+
+                <section class="schedule-card">
+
+                    <h3>Gates &amp; Grounds</h3>
+
+                    <p>
+                        Gates open at 8:00 AM daily.
+                        Midway rides run 11:00 AM until close.
+                    </p>
+
+                </section>
+
+                <section class="schedule-card">
+
+                    <h3>Live Music — Main Stage</h3>
+
+                    <ul>
+                        <li>12:00 PM — The Cream City Ramblers</li>
+                        <li>3:00 PM — Dairyland Brass Band</li>
+                        <li>7:30 PM — Headliner Concert</li>
+                    </ul>
+
+                </section>
+
+                <section class="schedule-card">
+
+                    <h3>Cream Puff Pavilion</h3>
+
+                    <p>
+                        Open 8:00 AM – 10:00 PM.
+                        Lines are shortest before 11:00 AM.
+                    </p>
+
+                    <img
+                        src="StateFair_CreamPuffs6pk.jpg"
+                        alt="Wisconsin State Fair cream puffs on a serving tray"
+                        class="feature-img"
+                    >
+
+                </section>
+
+                <section class="schedule-card">
+
+                    <h3>Livestock Barns</h3>
+
+                    <p>
+                        Dairy cattle judging runs all day in the Coliseum.
+                        4-H exhibits open 9:00 AM – 8:00 PM.
+                    </p>
+
+                    <img
+                        src="livestock.jpg"
+                        alt="Dairy cattle on display in the livestock barn"
+                        class="feature-img"
+                    >
+
+                </section>
+
+                <section class="schedule-card">
+
+                    <h3>Midway &amp; Games</h3>
+
+                    <p>
+                        Ferris wheel, log flume, and classic carnival
+                        games open 11:00 AM until close.
+                    </p>
+
+                    <img
+                        src="carnivalfair.jpeg"
+                        alt="Ferris wheel lit up at the fair midway at night"
+                        class="feature-img"
+                    >
+
+                </section>
+
+            </main>
+
+            <aside class="sidebar">
+
+                <section class="sidebar-section">
+
+                    <h3>Buy Tickets</h3>
+
+                    <p>
+                        Advance tickets save $5 at the gate.
+                    </p>
+
+                    <a href="#" class="ticket-btn">
+                        Get Tickets
+                    </a>
+
+                </section>
+
+                <section class="sidebar-section">
+
+                    <h3>Weather Today</h3>
+
+                    <p>
+                        82°F, sunny, light breeze off the midway.
+                    </p>
+
+                </section>
+
+                <section class="sidebar-section">
+
+                    <h3>Parking</h3>
+
+                    <p>
+                        Lots open at 7:00 AM.
+                        $12 per vehicle, cash or card.
+                    </p>
+
+                </section>
+
+            </aside>
+
         </div>
 
-        <div class="schedule-card">
-          <h3>Live Music — Main Stage</h3>
-          <ul>
-            <li>12:00 PM — The Cream City Ramblers</li>
-            <li>3:00 PM — Dairyland Brass Band</li>
-            <li>7:30 PM — Headliner Concert</li>
-          </ul>
-        </div>
+        <footer class="site-footer">
 
-        <div class="schedule-card">
-          <h3>Cream Puff Pavilion</h3>
-          <p>Open 8:00 AM – 10:00 PM. Lines are shortest before 11:00 AM.</p>
-          <img src="cream-puffs.jpg" alt="Wisconsin State Fair cream puffs on a serving tray" class="feature-img">
-        </div>
+            <p>
+                &copy; 2026 Wisconsin State Fair |
+                State Fair Park, West Allis
+            </p>
 
-        <div class="schedule-card">
-          <h3>Livestock Barns</h3>
-          <p>Dairy cattle judging runs all day in the Coliseum. 4-H exhibits open 9:00 AM – 8:00 PM.</p>
-          <img src="livestock.jpg" alt="Dairy cattle on display in the livestock barn" class="feature-img">
-        </div>
-
-        <div class="schedule-card">
-          <h3>Midway &amp; Games</h3>
-          <p>Ferris wheel, log flume, and classic carnival games open 11:00 AM until close.</p>
-          <img src="ferris-wheel.jpg" alt="Ferris wheel lit up at the fair midway at night" class="feature-img">
-        </div>
-      </main>
-
-      <aside class="sidebar">
-        <h3>Buy Tickets</h3>
-        <p>Advance tickets save $5 at the gate.</p>
-        <a href="#" class="ticket-btn">Get Tickets</a>
-
-        <h3>Weather Today</h3>
-        <p>82&deg;F, sunny, light breeze off the midway.</p>
-
-        <h3>Parking</h3>
-        <p>Lots open at 7:00 AM. $12 per vehicle, cash or card.</p>
-      </aside>
+        </footer>
 
     </div>
-
-    <footer class="site-footer">
-      <p>&copy; 2026 Wisconsin State Fair | State Fair Park, West Allis</p>
-    </footer>
-
-  </div>
 
 </body>
 </html>

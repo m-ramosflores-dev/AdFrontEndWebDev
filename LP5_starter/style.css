@@ -1,116 +1,306 @@
-body {
-  margin: 0;
-  font-family: 'Segoe UI', Arial, sans-serif;
-  color: #2b2118;
-  background: #faf6ef;
+
+/* ========================================
+   GLOBAL RESET
+======================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
 }
 
-{
-  width: 960px;
-  margin: 0 auto;
-  background: #fff;
+html {
+    scroll-behavior: smooth;
 }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #2b2118;
+    background: #faf6ef;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Accessibility: Respect reduced motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ========================================
+   MOBILE FIRST: BASE STYLES
+======================================== */
+
+.page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #ffffff;
+}
+
+/* HEADER */
 
 .site-header {
-  background: #7a1f1f;
-  color: #fff;
-  padding: 24px;
-  text-align: center;
+    background: #7a1f1f;
+    color: #ffffff;
+    padding: 24px 16px;
+    text-align: center;
 }
 
 .logo {
-  width: 120px;
+    width: 120px;
+    margin: 0 auto 12px;
 }
 
 .site-header h1 {
-  font-size: 36px;
-  margin: 8px 0 4px;
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+    line-height: 1.2;
+    margin: 8px 0;
 }
 
 .tagline {
-  font-size: 18px;
-  margin: 0;
+    font-size: 1rem;
+    margin: 0;
 }
 
+/* NAVIGATION */
+
 .site-nav {
-  background: #591616;
-  padding: 12px 24px;
+    background: #591616;
+    padding: 12px 16px;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 20px;
 }
 
 .site-nav a {
-  color: #fff;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 16px;
-  margin-right: 24px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 8px;
 }
 
+.site-nav a:hover {
+    color: #f4d6a0;
+    text-decoration: underline;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+a:focus-visible {
+    outline: 3px solid #f2c66d;
+    outline-offset: 4px;
+}
+
+/* MAIN LAYOUT */
+
 .layout {
-  width: 960px;
-  overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 16px;
 }
 
 .content {
-  width: 680px;
-  float: left;
-  padding: 24px;
+    width: 100%;
+    min-width: 0;
 }
 
-.sidebar {
-  width: 240px;
-  float: left;
-  padding: 24px;
-  background: #f4ede1;
+.content h2 {
+    color: #7a1f1f;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    margin-top: 0;
+    margin-bottom: 20px;
 }
+
+/* SCHEDULE CARDS */
 
 .schedule-card {
-  border: 1px solid #e2d8c8;
-  border-radius: 8px;
-  padding: 16px;
-  margin-bottom: 16px;
+    border: 1px solid #e2d8c8;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    background: #ffffff;
 }
 
 .schedule-card h3 {
-  margin-top: 0;
-  font-size: 20px;
-  color: #7a1f1f;
+    margin-top: 0;
+    font-size: 1.25rem;
+    color: #7a1f1f;
+    line-height: 1.4;
 }
 
 .schedule-card p,
 .schedule-card li {
-  font-size: 16px;
+    font-size: 1rem;
+}
+
+.schedule-card ul {
+    padding-left: 24px;
 }
 
 .feature-img {
-  width: 600px;
-  border-radius: 6px;
-  margin-top: 8px;
+    width: 100%;
+    border-radius: 6px;
+    margin-top: 12px;
+    object-fit: cover;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 100%;
+    padding: 20px;
+    background: #f4ede1;
+    border-radius: 8px;
+}
+
+.sidebar-section {
+    margin-bottom: 24px;
+}
+
+.sidebar-section:last-child {
+    margin-bottom: 0;
 }
 
 .sidebar h3 {
-  font-size: 18px;
-  color: #7a1f1f;
+    font-size: 1.15rem;
+    color: #7a1f1f;
+    margin-top: 0;
+    margin-bottom: 8px;
 }
 
 .sidebar p {
-  font-size: 15px;
+    font-size: 0.95rem;
 }
+
+/* TICKET BUTTON */
 
 .ticket-btn {
-  display: inline-block;
-  background: #7a1f1f;
-  color: #fff;
-  padding: 10px 20px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-size: 16px;
-  margin-bottom: 16px;
+    display: inline-block;
+    background: #7a1f1f;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 16px;
 }
 
+.ticket-btn:hover {
+    background: #591616;
+}
+
+.ticket-btn:focus-visible {
+    outline: 3px solid #2b2118;
+    outline-offset: 4px;
+}
+
+/* FOOTER */
+
 .site-footer {
-  background: #2b2118;
-  color: #ccc;
-  text-align: center;
-  padding: 16px;
-  font-size: 14px;
+    background: #2b2118;
+    color: #ffffff;
+    text-align: center;
+    padding: 16px;
+    font-size: 0.875rem;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+/* ========================================
+   TABLET: 600px AND UP
+======================================== */
+
+@media screen and (min-width: 600px) {
+
+    .site-header {
+        padding: 32px 24px;
+    }
+
+    .tagline {
+        font-size: 1.125rem;
+    }
+
+    .site-nav {
+        justify-content: flex-start;
+        padding: 12px 24px;
+        gap: 16px;
+    }
+
+    .layout {
+        padding: 24px;
+        gap: 24px;
+    }
+
+    .schedule-card {
+        padding: 20px;
+    }
+
+    .feature-img {
+        width: 100%;
+    }
+
+    .sidebar {
+        padding: 24px;
+    }
+
+}
+
+/* ========================================
+   DESKTOP: 1024px AND UP
+======================================== */
+
+@media screen and (min-width: 1024px) {
+
+    .layout {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 32px;
+        padding: 32px;
+    }
+
+    .content {
+        flex: 7;
+        min-width: 0;
+    }
+
+    .sidebar {
+        flex: 3;
+        min-width: 0;
+        padding: 24px;
+    }
+
+    .site-header {
+        padding: 40px 24px;
+    }
+
+    .schedule-card {
+        padding: 24px;
+    }
+
+    .feature-img {
+        width: 100%;
+    }
+
 }
