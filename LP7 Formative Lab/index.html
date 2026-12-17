@@ -2,285 +2,677 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore the Wisconsin State Fair visitor portal for attractions, fair food, agriculture exhibits, and visitor tips.">
-  <title>Wisconsin State Fair | Visitor Portal</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <meta name="description" content="Explore the Wisconsin State Fair! Discover fair food, exciting rides, live entertainment, agriculture, and visitor information.">
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="style.css" rel="stylesheet">
+    <title>Wisconsin State Fair | Visitor Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <nav class="navbar navbar-expand-lg fair-navbar" aria-label="Main navigation">
-    <div class="container">
-      <a class="navbar-brand" href="#home">WISCONSIN STATE FAIR</a>
+    <!-- SKIP LINK -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-        data-bs-target="#fairNavigation" aria-controls="fairNavigation"
-        aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
 
-      <div class="collapse navbar-collapse" id="fairNavigation">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="#attractions">Attractions</a></li>
-          <li class="nav-item"><a class="nav-link" href="#food">Food</a></li>
-          <li class="nav-item"><a class="nav-link" href="#information">Visitor Info</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+                <div class="brand d-flex align-items-center gap-3">
+                    <img src="Wi-State-Fair-Logo.png"
+                         alt="Wisconsin State Fair logo"
+                         class="logo">
 
-  <main id="main-content">
+                    <div>
+                        <h1>Wisconsin State Fair</h1>
+                        <p class="tagline mb-0">
+                            11 Days of Cream Puffs, Livestock, and Midway Lights
+                        </p>
+                    </div>
+                </div>
 
-    <header class="hero" id="home">
-      <div class="container hero-content">
-        <span class="hero-label">Welcome to Wisconsin</span>
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                    <a href="#attractions" class="btn btn-gold">
+                        Explore the Fair
+                    </a>
 
-        <h1>Big Fun. Great Food.<br>
-          <span>Unforgettable Memories.</span>
-        </h1>
+                    <a href="#visitor-info" class="btn btn-outline-light">
+                        Plan Your Visit
+                    </a>
+                </div>
 
-        <p>
-          Experience the excitement of the Wisconsin State Fair!
-          Discover thrilling attractions, delicious fair food, live
-          entertainment, and memorable moments for the whole family.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn btn-fair me-sm-2" href="#attractions">Explore the Fair</a>
-          <a class="btn btn-outline-fair mt-2 mt-sm-0" href="#information">
-            Visitor Information
-          </a>
+            </div>
         </div>
-      </div>
     </header>
 
-    <section class="container my-4" aria-label="Visitor announcement">
-      <div class="alert fair-alert mb-0" role="status">
-        <strong>Plan your visit!</strong>
-        Explore attractions, food, and helpful visitor information
-        before heading to the fair.
-      </div>
-    </section>
 
-    <section class="container section-space" id="attractions">
-      <div class="text-center section-intro">
-        <span class="badge rounded-pill badge-fair">EXPLORE THE FAIR</span>
-        <h2 class="section-heading mt-3">Something for Everyone</h2>
-        <p class="section-subtitle">
-          From exciting rides to traditional fair experiences,
-          there is always something new to discover.
-        </p>
-      </div>
+    <!-- RESPONSIVE BOOTSTRAP NAVBAR -->
+    <nav class="navbar navbar-expand-lg fair-navbar" aria-label="Main navigation">
+        <div class="container">
 
-      <div class="row g-4">
+            <a class="navbar-brand" href="index.html">
+                Fair Visitor Portal
+            </a>
 
-        <div class="col-md-6 col-lg-4">
-          <article class="card visitor-card card-featured h-100">
-            <div class="card-accent" aria-hidden="true"></div>
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
 
-            <img
-              class="card-img-top feature-card-image"
-              src="carnivalfair.jpeg"
-              alt="Fair visitors and attractions at Wisconsin State Fair Park"
-              loading="lazy">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-            <div class="card-body p-4">
-              <span class="badge badge-fair mb-3">ADVENTURE</span>
-              <h3 class="card-title">Carnival Rides</h3>
-              <p class="card-text">
-                Enjoy exciting rides, colorful midway attractions,
-                and games for visitors of all ages.
-              </p>
-              <a class="btn btn-fair mt-2" href="#information">
-                Plan Your Visit
-              </a>
-            </div>
-          </article>
-        </div>
+            <div class="collapse navbar-collapse" id="mainNavbar">
 
-        <div class="col-md-6 col-lg-4">
-          <article class="card visitor-card h-100">
-            <div class="card-accent accent-coral" aria-hidden="true"></div>
+                <ul class="navbar-nav ms-auto">
 
-            <img
-              class="card-img-top feature-card-image"
-              src="StateFair_CreamPuffs6pk.jpg"
-              alt="Cream puffs from the Wisconsin State Fair"
-              loading="lazy">
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                           href="index.html"
+                           aria-current="page">Home</a>
+                    </li>
 
-            <div class="card-body p-4">
-              <span class="badge badge-fair mb-3">FOOD &amp; DRINK</span>
-              <h3 class="card-title" id="food">Fair Favorites</h3>
-              <p class="card-text">
-                Treat yourself to Wisconsin favorites, sweet desserts,
-                cream puffs, and classic fair snacks.
-              </p>
-              <a class="btn btn-fair mt-2" href="#information">
-                Explore Visitor Info
-              </a>
-            </div>
-          </article>
-        </div>
+                    <li class="nav-item">
+                        <a class="nav-link" href="schedule.html">Schedule</a>
+                    </li>
 
-        <div class="col-md-6 col-lg-4">
-          <article class="card visitor-card h-100">
-            <div class="card-accent accent-green" aria-hidden="true"></div>
+                    <li class="nav-item">
+                        <a class="nav-link"
+                           href="https://wistatefair.com/fair/">
+                            Tickets
+                        </a>
+                    </li>
 
-            <img
-              class="card-img-top feature-card-image"
-              src="livestock.jpg"
-              alt="Livestock and dairy cattle at the Wisconsin State Fair"
-              loading="lazy">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#attractions">Attractions</a>
+                    </li>
 
-            <div class="card-body p-4">
-              <span class="badge badge-fair mb-3">AGRICULTURE</span>
-              <h3 class="card-title">Livestock &amp; Exhibits</h3>
-              <p class="card-text">
-                Discover Wisconsin agriculture, livestock exhibits,
-                educational displays, and family activities.
-              </p>
-              <a class="btn btn-fair mt-2" href="#information">
-                Learn More
-              </a>
-            </div>
-          </article>
-        </div>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#visitor-info">
+                            Visitor Information
+                        </a>
+                    </li>
 
-      </div>
-    </section>
-
-    <section class="information-section section-space" id="information">
-      <div class="container">
-        <div class="text-center section-intro">
-          <span class="badge rounded-pill badge-fair">VISITOR GUIDE</span>
-          <h2 class="section-heading mt-3">Helpful Visitor Information</h2>
-          <p class="section-subtitle">
-            Find answers to common questions and get ready for a fun fair day.
-          </p>
-        </div>
-
-        <div class="row justify-content-center">
-          <div class="col-lg-8">
-            <div class="accordion visitor-accordion" id="visitorAccordion">
-
-              <div class="accordion-item">
-                <h3 class="accordion-header" id="headingOne">
-                  <button class="accordion-button" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#collapseOne"
-                    aria-expanded="true" aria-controls="collapseOne">
-                    Where is the Wisconsin State Fair?
-                  </button>
-                </h3>
-                <div id="collapseOne" class="accordion-collapse collapse show"
-                  aria-labelledby="headingOne" data-bs-parent="#visitorAccordion">
-                  <div class="accordion-body">
-                    The Wisconsin State Fair takes place at Wisconsin
-                    State Fair Park in West Allis, Wisconsin.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header" id="headingTwo">
-                  <button class="accordion-button collapsed" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#collapseTwo"
-                    aria-expanded="false" aria-controls="collapseTwo">
-                    What should I know before visiting?
-                  </button>
-                </h3>
-                <div id="collapseTwo" class="accordion-collapse collapse"
-                  aria-labelledby="headingTwo" data-bs-parent="#visitorAccordion">
-                  <div class="accordion-body">
-                    Review admission prices, event schedules, parking
-                    information, and visitor guidelines before planning
-                    your trip. Check the official fair website for the
-                    latest details.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header" id="headingThree">
-                  <button class="accordion-button collapsed" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#collapseThree"
-                    aria-expanded="false" aria-controls="collapseThree">
-                    What food can I find at the fair?
-                  </button>
-                </h3>
-                <div id="collapseThree" class="accordion-collapse collapse"
-                  aria-labelledby="headingThree" data-bs-parent="#visitorAccordion">
-                  <div class="accordion-body">
-                    Visitors can explore traditional fair foods, Wisconsin
-                    specialties, desserts, snacks, and beverages.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header" id="headingFour">
-                  <button class="accordion-button collapsed" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#collapseFour"
-                    aria-expanded="false" aria-controls="collapseFour">
-                    What attractions are available?
-                  </button>
-                </h3>
-                <div id="collapseFour" class="accordion-collapse collapse"
-                  aria-labelledby="headingFour" data-bs-parent="#visitorAccordion">
-                  <div class="accordion-body">
-                    Explore carnival rides, live entertainment, agricultural
-                    exhibits, livestock shows, competitions, and family activities.
-                  </div>
-                </div>
-              </div>
+                </ul>
 
             </div>
-          </div>
         </div>
-      </div>
-    </section>
+    </nav>
 
-    <section class="container section-space">
-      <div class="fair-cta text-center">
-        <h2>Make Your Next Fair Day Memorable!</h2>
-        <p class="mt-3 mb-4">
-          Start planning your Wisconsin State Fair experience.
-        </p>
-        <a class="btn btn-fair" href="https://wistatefair.com/"
-          target="_blank" rel="noopener noreferrer">
-          Visit the Official Fair Website
-          <span class="visually-hidden">(opens in a new tab)</span>
-        </a>
-      </div>
-    </section>
 
-  </main>
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
 
-  <footer class="fair-footer">
-    <div class="container text-center">
-      <h2>Wisconsin State Fair</h2>
-      <p>Celebrating Wisconsin traditions, community, agriculture, and fun.</p>
-      <p>
-        <a href="https://wistatefair.com/" target="_blank"
-          rel="noopener noreferrer">
-          Official Wisconsin State Fair Website
-          <span class="visually-hidden">(opens in a new tab)</span>
-        </a>
-      </p>
-      <hr>
-      <p class="small mb-0">Wisconsin State Fair Visitor Portal</p>
-    </div>
-  </footer>
+        <!-- HERO SECTION -->
+        <section class="hero-section">
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+            <div class="container py-5">
+
+                <div class="row align-items-center g-4">
+
+                    <div class="col-lg-7">
+
+                        <p class="eyebrow">Welcome to the Wisconsin State Fair!</p>
+
+                        <h2 class="hero-title">
+                            Make Memories at the Fair
+                        </h2>
+
+                        <p class="hero-description">
+                            Celebrate Wisconsin traditions with delicious
+                            fair food, exciting rides, live entertainment,
+                            farm animals, and unforgettable family fun.
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+
+                            <a href="https://wistatefair.com/fair/"
+                               class="btn btn-fair btn-lg">
+                                Get Your Tickets
+                            </a>
+
+                            <a href="#attractions"
+                               class="btn btn-outline-fair btn-lg">
+                                Explore Attractions
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <!-- HERO PHOTO -->
+                    <div class="col-lg-5">
+
+                        <div class="hero-image-wrapper">
+
+                            <!-- Image source: Existing LP6 project image.
+                                 carnivalfair.jpeg.
+                                 Original image source/attribution should be retained. -->
+
+                            <img src="carnivalfair.jpeg"
+                                 alt="Visitors enjoying the colorful carnival midway"
+                                 class="hero-image">
+
+                            <div class="image-caption">
+                                Experience the excitement of the fair!
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-section py-5">
+
+            <div class="container text-center">
+
+                <span class="section-label">A Wisconsin Tradition</span>
+
+                <h2>Something for Everyone</h2>
+
+                <p class="welcome-description mx-auto">
+                    From the first cream puff to the final ride of the night,
+                    the Wisconsin State Fair brings together food, agriculture,
+                    entertainment, and community for a summer celebration.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- PHOTO CAROUSEL: GROUP B COMPONENT -->
+        <section class="carousel-section py-5">
+
+            <div class="container">
+
+                <div class="section-heading text-center mb-4">
+                    <span class="section-label">Experience the Excitement</span>
+                    <h2>Life at the Fair</h2>
+                    <p>Take a look at some of the experiences waiting for you.</p>
+                </div>
+
+                <div id="fairCarousel"
+                     class="carousel slide fair-carousel"
+                     data-bs-interval="false"
+                     aria-label="Wisconsin State Fair photo gallery">
+
+                    <!-- Carousel indicators -->
+                    <div class="carousel-indicators">
+
+                        <button type="button"
+                                data-bs-target="#fairCarousel"
+                                data-bs-slide-to="0"
+                                class="active"
+                                aria-current="true"
+                                aria-label="Show midway photograph">
+                        </button>
+
+                        <button type="button"
+                                data-bs-target="#fairCarousel"
+                                data-bs-slide-to="1"
+                                aria-label="Show cream puffs photograph">
+                        </button>
+
+                        <button type="button"
+                                data-bs-target="#fairCarousel"
+                                data-bs-slide-to="2"
+                                aria-label="Show livestock photograph">
+                        </button>
+
+                    </div>
+
+                    <div class="carousel-inner">
+
+                        <!-- SLIDE ONE -->
+                        <div class="carousel-item active">
+
+                            <!-- Image source: Existing LP6 project image.
+                                 carnivalfair.jpeg. -->
+
+                            <img src="carnivalfair.jpeg"
+                                 class="d-block w-100 carousel-image"
+                                 alt="Colorful carnival rides and midway attractions">
+
+                            <div class="carousel-caption">
+                                <h3>Midway Lights and Excitement</h3>
+                                <p>Enjoy thrilling rides and classic fair games.</p>
+                            </div>
+
+                        </div>
+
+                        <!-- SLIDE TWO -->
+                        <div class="carousel-item">
+
+                            <!-- Image source: Existing LP5 project image.
+                                 StateFair_CreamPuffs6pk.jpg. -->
+
+                            <img src="StateFair_CreamPuffs6pk.jpg"
+                                 class="d-block w-100 carousel-image"
+                                 alt="Freshly prepared Wisconsin State Fair cream puffs">
+
+                            <div class="carousel-caption">
+                                <h3>Wisconsin's Famous Cream Puffs</h3>
+                                <p>Enjoy one of the fair's most beloved traditions.</p>
+                            </div>
+
+                        </div>
+
+                        <!-- SLIDE THREE -->
+                        <div class="carousel-item">
+
+                            <!-- Image source: Existing LP6 project image.
+                                 livestock.jpg. -->
+
+                            <img src="livestock.jpg"
+                                 class="d-block w-100 carousel-image"
+                                 alt="Dairy cattle at an agricultural livestock exhibit">
+
+                            <div class="carousel-caption">
+                                <h3>Agriculture and Farm Traditions</h3>
+                                <p>Discover Wisconsin agriculture and livestock exhibits.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Previous button -->
+                    <button class="carousel-control-prev"
+                            type="button"
+                            data-bs-target="#fairCarousel"
+                            data-bs-slide="prev"
+                            aria-label="Previous photograph">
+
+                        <span class="carousel-control-prev-icon"
+                              aria-hidden="true"></span>
+
+                    </button>
+
+                    <!-- Next button -->
+                    <button class="carousel-control-next"
+                            type="button"
+                            data-bs-target="#fairCarousel"
+                            data-bs-slide="next"
+                            aria-label="Next photograph">
+
+                        <span class="carousel-control-next-icon"
+                              aria-hidden="true"></span>
+
+                    </button>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ATTRACTIONS: BOOTSTRAP CARDS -->
+        <section class="attractions-section py-5" id="attractions">
+
+            <div class="container">
+
+                <div class="section-heading text-center mb-5">
+
+                    <span class="section-label">Explore the Fairgrounds</span>
+
+                    <h2>Discover Your Favorite Attractions</h2>
+
+                    <p>
+                        There is always something exciting to see, taste, and experience.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- CARD ONE -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="card attraction-card h-100">
+
+                            <!-- Image source: Existing LP5 project image. -->
+                            <img src="StateFair_CreamPuffs6pk.jpg"
+                                 class="card-img-top"
+                                 alt="Wisconsin State Fair cream puffs">
+
+                            <div class="card-body">
+
+                                <span class="card-category">Food and Treats</span>
+
+                                <h3 class="card-title">Famous Fair Food</h3>
+
+                                <p class="card-text">
+                                    Enjoy Wisconsin favorites, fresh cream puffs,
+                                    delicious treats, and food from the midway.
+                                </p>
+
+                                <a href="https://wistatefair.com/fair/"
+                                   class="btn btn-card mt-auto">
+                                    Discover Fair Food
+                                </a>
+
+                            </div>
+                        </article>
+                    </div>
+
+
+                    <!-- CARD TWO -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="card attraction-card h-100">
+
+                            <!-- Image source: Existing LP6 project image. -->
+                            <img src="carnivalfair.jpeg"
+                                 class="card-img-top"
+                                 alt="Visitors enjoying the carnival midway">
+
+                            <div class="card-body">
+
+                                <span class="card-category">Rides and Games</span>
+
+                                <h3 class="card-title">Rides and Midway Games</h3>
+
+                                <p class="card-text">
+                                    Experience thrilling rides, carnival games,
+                                    bright lights, and classic fair excitement.
+                                </p>
+
+                                <a href="https://wistatefair.com/fair/"
+                                   class="btn btn-card mt-auto">
+                                    Explore the Midway
+                                </a>
+
+                            </div>
+                        </article>
+                    </div>
+
+
+                    <!-- CARD THREE -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <article class="card attraction-card h-100">
+
+                            <!-- Image source: Existing LP6 project image. -->
+                            <img src="livestock.jpg"
+                                 class="card-img-top"
+                                 alt="Dairy cattle at a Wisconsin livestock exhibit">
+
+                            <div class="card-body">
+
+                                <span class="card-category">Agriculture</span>
+
+                                <h3 class="card-title">Agriculture and Animals</h3>
+
+                                <p class="card-text">
+                                    Discover Wisconsin agriculture, livestock
+                                    exhibits, farm traditions, and 4-H projects.
+                                </p>
+
+                                <a href="https://wistatefair.com/fair/"
+                                   class="btn btn-card mt-auto">
+                                    Visit the Barns
+                                </a>
+
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ENTERTAINMENT SECTION -->
+        <section class="entertainment-section py-5">
+
+            <div class="container">
+
+                <div class="row align-items-center g-4">
+
+                    <div class="col-lg-8">
+
+                        <span class="section-label">Music, Shows, and More</span>
+
+                        <h2>Entertainment All Day Long</h2>
+
+                        <p>
+                            Enjoy live music, family shows, special performances,
+                            and exciting events throughout the fairgrounds.
+                            There is always something new to experience!
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-4 text-lg-end">
+
+                        <a href="schedule.html"
+                           class="btn btn-gold btn-lg">
+                            View the Daily Schedule
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- VISITOR INFORMATION: BOOTSTRAP ACCORDION -->
+        <section class="visitor-section py-5" id="visitor-info">
+
+            <div class="container">
+
+                <div class="section-heading text-center mb-5">
+
+                    <span class="section-label">Before You Arrive</span>
+
+                    <h2>Plan Your Visit</h2>
+
+                    <p>
+                        Find helpful information to prepare for your fair experience.
+                    </p>
+
+                </div>
+
+                <div class="row g-5">
+
+                    <div class="col-lg-5">
+
+                        <div class="visit-card">
+
+                            <h3>Wisconsin State Fair Park</h3>
+
+                            <p class="visit-address">
+                                640 S. 84th Street<br>
+                                West Allis, WI 53214
+                            </p>
+
+                            <hr>
+
+                            <h4>Don't Miss</h4>
+
+                            <ul class="visit-list">
+                                <li>Famous Wisconsin cream puffs</li>
+                                <li>Live entertainment</li>
+                                <li>Livestock and farm exhibits</li>
+                                <li>Midway rides and games</li>
+                            </ul>
+
+                            <a href="https://wistatefair.com/fair/"
+                               class="btn btn-fair w-100 mt-3">
+                                Official Fair Website
+                            </a>
+
+                        </div>
+                    </div>
+
+
+                    <div class="col-lg-7">
+
+                        <div class="accordion fair-accordion" id="visitorAccordion">
+
+                            <!-- ACCORDION ITEM ONE -->
+                            <div class="accordion-item">
+
+                                <h3 class="accordion-header" id="headingTickets">
+
+                                    <button class="accordion-button"
+                                            type="button"
+                                            data-bs-toggle="collapse"
+                                            data-bs-target="#collapseTickets"
+                                            aria-expanded="true"
+                                            aria-controls="collapseTickets">
+
+                                        Tickets and Admission
+
+                                    </button>
+
+                                </h3>
+
+                                <div id="collapseTickets"
+                                     class="accordion-collapse collapse show"
+                                     aria-labelledby="headingTickets"
+                                     data-bs-parent="#visitorAccordion">
+
+                                    <div class="accordion-body">
+
+                                        Check the official Wisconsin State Fair
+                                        website for ticket prices, admission
+                                        information, and available ticket options.
+
+                                        <a href="https://wistatefair.com/fair/">
+                                            Visit the official website.
+                                        </a>
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- ACCORDION ITEM TWO -->
+                            <div class="accordion-item">
+
+                                <h3 class="accordion-header" id="headingParking">
+
+                                    <button class="accordion-button collapsed"
+                                            type="button"
+                                            data-bs-toggle="collapse"
+                                            data-bs-target="#collapseParking"
+                                            aria-expanded="false"
+                                            aria-controls="collapseParking">
+
+                                        Parking and Directions
+
+                                    </button>
+
+                                </h3>
+
+                                <div id="collapseParking"
+                                     class="accordion-collapse collapse"
+                                     aria-labelledby="headingParking"
+                                     data-bs-parent="#visitorAccordion">
+
+                                    <div class="accordion-body">
+
+                                        Visit the official fair website for
+                                        parking information, entrances, maps,
+                                        and directions to the fairgrounds.
+
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- ACCORDION ITEM THREE -->
+                            <div class="accordion-item">
+
+                                <h3 class="accordion-header" id="headingSchedule">
+
+                                    <button class="accordion-button collapsed"
+                                            type="button"
+                                            data-bs-toggle="collapse"
+                                            data-bs-target="#collapseSchedule"
+                                            aria-expanded="false"
+                                            aria-controls="collapseSchedule">
+
+                                        Events and Entertainment
+
+                                    </button>
+
+                                </h3>
+
+                                <div id="collapseSchedule"
+                                     class="accordion-collapse collapse"
+                                     aria-labelledby="headingSchedule"
+                                     data-bs-parent="#visitorAccordion">
+
+                                    <div class="accordion-body">
+
+                                        Explore live music, family entertainment,
+                                        special events, agricultural exhibits,
+                                        and daily fair activities.
+
+                                        <a href="schedule.html">
+                                            View the daily schedule.
+                                        </a>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container text-center">
+
+            <p class="footer-title">Wisconsin State Fair</p>
+
+            <p>
+                &copy; 2026 Wisconsin State Fair |
+                State Fair Park, West Allis
+            </p>
+
+            <p class="mb-0">
+                Celebrating Wisconsin traditions, food, and fun.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>

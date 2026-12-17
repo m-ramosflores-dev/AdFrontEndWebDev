@@ -1,336 +1,659 @@
-:root {
-  --bs-primary: #d94735;
-  --bs-primary-rgb: 217, 71, 53;
-  --bs-secondary: #17324d;
-  --bs-secondary-rgb: 23, 50, 77;
-  --bs-font-sans-serif: "DM Sans", sans-serif;
-  --bs-body-font-family: "DM Sans", sans-serif;
-  --bs-body-color: #243247;
-  --bs-body-bg: #fff9ed;
-  --bs-link-color: #a83225;
-  --bs-link-hover-color: #7f241b;
 
-  --fair-red: #c83d2e;
-  --fair-navy: #17324d;
-  --fair-yellow: #f7c84b;
-  --fair-cream: #fff9ed;
-  --fair-green: #4d7755;
+/* =========================================
+   WISCONSIN STATE FAIR
+   CUSTOM BOOTSTRAP THEME
+========================================= */
+
+:root {
+    --bs-primary: #7a1f1f;
+    --bs-primary-rgb: 122, 31, 31;
+
+    --bs-secondary: #591616;
+    --bs-secondary-rgb: 89, 22, 22;
+
+    --bs-success: #496b45;
+    --bs-warning: #d6a44c;
+
+    --bs-body-bg: #faf6ef;
+    --bs-body-color: #2b2118;
+
+    --bs-font-sans-serif: "DM Sans", Arial, sans-serif;
+    --bs-body-font-family: "DM Sans", Arial, sans-serif;
+
+    --bs-border-radius: 10px;
+    --bs-border-radius-lg: 14px;
+
+    --fair-burgundy: #7a1f1f;
+    --fair-dark: #591616;
+    --fair-gold: #f4d6a0;
+    --fair-cream: #faf6ef;
+    --fair-light: #f4ede1;
+    --fair-text: #2b2118;
+}
+
+
+/* =========================================
+   GLOBAL STYLING
+========================================= */
+
+* {
+    box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 1rem;
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
 }
 
 body {
-  background: var(--fair-cream);
-  font-family: var(--bs-body-font-family);
-  line-height: 1.65;
+    margin: 0;
+    font-family: var(--bs-body-font-family);
+    background: var(--fair-cream);
+    color: var(--fair-text);
+    line-height: 1.7;
 }
 
-h1, h2, h3, h4, .navbar-brand {
-  font-family: "Outfit", sans-serif;
-  font-weight: 800;
-  line-height: 1.2;
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+}
+
+section {
+    scroll-margin-top: 75px;
 }
 
 a {
-  color: var(--bs-link-color);
+    color: var(--fair-burgundy);
 }
 
-a:focus-visible,
-button:focus-visible {
-  outline: 3px solid #e2a900;
-  outline-offset: 4px;
-  box-shadow: none;
+a:hover {
+    color: var(--fair-dark);
 }
+
+:focus-visible {
+    outline: 3px solid #b77b13 !important;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   SKIP LINK
+========================================= */
 
 .skip-link {
-  position: absolute;
-  top: -5rem;
-  left: 1rem;
-  z-index: 2000;
-  padding: 0.75rem 1rem;
-  background: #fff;
-  color: var(--fair-navy);
-  border: 2px solid var(--fair-navy);
-  border-radius: 0.5rem;
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    z-index: 2000;
+    background: #ffffff;
+    color: var(--fair-dark);
+    padding: 12px 18px;
+    border: 2px solid var(--fair-burgundy);
+    border-radius: 6px;
+    font-weight: 700;
 }
 
 .skip-link:focus {
-  top: 1rem;
+    top: 10px;
 }
 
-.fair-navbar {
-  background: var(--fair-navy);
+
+/* =========================================
+   HEADER
+========================================= */
+
+.site-header {
+    background: var(--fair-burgundy);
+    color: #ffffff;
+    padding: 26px 0;
+    border-bottom: 5px solid var(--fair-gold);
 }
 
-.navbar-brand {
-  color: var(--fair-yellow) !important;
-  font-size: 1.15rem;
-  letter-spacing: 0.02em;
+.brand {
+    min-width: 0;
 }
 
-.fair-navbar .nav-link {
-  color: #fff;
-  font-weight: 700;
-  padding: 0.65rem 0.85rem;
+.logo {
+    width: 105px;
+    height: auto;
+    object-fit: contain;
 }
 
-.fair-navbar .nav-link:hover,
-.fair-navbar .nav-link:focus {
-  color: var(--fair-yellow);
+.brand h1 {
+    font-size: clamp(1.5rem, 4vw, 2.4rem);
+    margin: 0;
+    line-height: 1.2;
 }
 
-.navbar-toggler {
-  border: 2px solid #fff;
+.tagline {
+    color: #f9e8cf;
+    font-size: 0.9rem;
+    margin-top: 8px;
 }
 
-.navbar-toggler:focus {
-  box-shadow: 0 0 0 0.2rem rgba(247, 200, 75, 0.45);
+
+/* =========================================
+   CUSTOM BUTTONS
+========================================= */
+
+.btn {
+    font-weight: 700;
+    border-radius: 7px;
+    padding: 10px 20px;
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                transform 0.2s ease;
 }
 
-.hero {
-  color: #fff;
-  background:
-    radial-gradient(circle at 85% 15%, rgba(217, 71, 53, 0.38), transparent 30%),
-    linear-gradient(125deg, #17324d, #244e6d);
-  padding: clamp(4rem, 10vw, 7rem) 1rem;
-  text-align: center;
+.btn-gold {
+    background: var(--fair-gold);
+    color: var(--fair-dark);
+    border: 2px solid var(--fair-gold);
 }
 
-.hero-content {
-  max-width: 950px;
-}
-
-.hero h1 {
-  font-size: clamp(2.4rem, 6vw, 4.8rem);
-  margin: 0 auto 1.25rem;
-}
-
-.hero h1 span {
-  color: var(--fair-yellow);
-}
-
-.hero p {
-  max-width: 700px;
-  margin: 0 auto 1.75rem;
-  font-size: clamp(1rem, 2vw, 1.15rem);
-}
-
-.hero-label {
-  display: inline-block;
-  background: var(--fair-yellow);
-  color: var(--fair-navy);
-  border-radius: 2rem;
-  padding: 0.45rem 1rem;
-  margin-bottom: 1.4rem;
-  font-size: 0.8rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.btn-fair,
-.btn-outline-fair {
-  border-radius: 2rem;
-  padding: 0.7rem 1.25rem;
-  font-weight: 700;
-  transition: transform 0.2s ease, background-color 0.2s ease;
+.btn-gold:hover {
+    background: #ffffff;
+    color: var(--fair-dark);
+    border-color: #ffffff;
+    transform: translateY(-2px);
 }
 
 .btn-fair {
-  background: var(--fair-red);
-  color: #fff;
-  border: 2px solid var(--fair-red);
+    background: var(--fair-burgundy);
+    color: #ffffff;
+    border: 2px solid var(--fair-burgundy);
 }
 
-.btn-fair:hover,
-.btn-fair:focus {
-  background: #a83225;
-  border-color: #a83225;
-  color: #fff;
-  transform: translateY(-2px);
+.btn-fair:hover {
+    background: var(--fair-dark);
+    color: #ffffff;
+    border-color: var(--fair-dark);
 }
 
 .btn-outline-fair {
-  color: #fff;
-  border: 2px solid #fff;
+    background: transparent;
+    color: var(--fair-burgundy);
+    border: 2px solid var(--fair-burgundy);
 }
 
-.btn-outline-fair:hover,
-.btn-outline-fair:focus {
-  background: #fff;
-  color: var(--fair-navy);
+.btn-outline-fair:hover {
+    background: var(--fair-burgundy);
+    color: #ffffff;
 }
 
-.fair-alert {
-  background: #fff0c4;
-  color: #17324d;
-  border: 0;
-  border-left: 6px solid #d6a400;
-  border-radius: 0.65rem;
-  padding: 1.1rem 1.25rem;
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.fair-navbar {
+    background: var(--fair-dark);
+    padding: 12px 0;
+    border-bottom: 3px solid var(--fair-gold);
 }
 
-.section-space {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
+.fair-navbar .navbar-brand {
+    color: #ffffff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 700;
 }
 
-.section-intro {
-  margin-bottom: 2.5rem;
+.fair-navbar .navbar-brand:hover {
+    color: var(--fair-gold);
 }
 
-.section-heading {
-  color: var(--fair-navy);
-  font-size: clamp(2rem, 4vw, 2.8rem);
+.fair-navbar .nav-link {
+    color: #ffffff;
+    font-weight: 600;
+    padding: 10px 14px !important;
+    border-radius: 5px;
 }
 
-.section-subtitle {
-  color: #4b5b70;
-  max-width: 650px;
-  margin: 0 auto;
+.fair-navbar .nav-link:hover,
+.fair-navbar .nav-link.active {
+    color: var(--fair-gold);
+    background: rgba(255, 255, 255, 0.08);
+    text-decoration: underline;
+    text-underline-offset: 5px;
 }
 
-.badge-fair {
-  background: #fce5df;
-  color: #84271e;
-  padding: 0.5rem 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.03em;
+.fair-navbar .navbar-toggler {
+    border: 2px solid var(--fair-gold);
 }
 
-.visitor-card {
-  background: #fff;
-  border: 1px solid #eadfce;
-  border-radius: 1rem;
-  overflow: hidden;
-  box-shadow: 0 7px 20px rgba(23, 50, 77, 0.08);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+.fair-navbar .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
 }
 
-.visitor-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 26px rgba(23, 50, 77, 0.14);
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero-section {
+    background:
+        linear-gradient(120deg, #f4ede1, #fffaf2);
+    padding: 20px 0;
 }
 
-.card-featured {
-  background-color: #fffae0;
-  border: 2px solid #9a4a00;
-  border-radius: 1rem;
+.eyebrow,
+.section-label {
+    display: inline-block;
+    color: var(--fair-burgundy);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    font-size: 0.8rem;
 }
 
-.card-accent {
-  height: 0.55rem;
-  background: var(--fair-yellow);
+.hero-title {
+    color: var(--fair-burgundy);
+    font-size: clamp(2.2rem, 5vw, 3.7rem);
+    line-height: 1.15;
+    margin: 12px 0 18px;
 }
 
-.accent-coral {
-  background: var(--fair-red);
+.hero-description {
+    max-width: 600px;
+    font-size: 1.08rem;
 }
 
-.accent-green {
-  background: var(--fair-green);
+.hero-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(43, 33, 24, 0.2);
 }
 
-.feature-card-image {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  object-position: center;
+.hero-image {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
 }
 
-.visitor-card .card-img-top {
-  border-bottom: 3px solid var(--fair-yellow);
+.image-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(43, 20, 20, 0.85);
+    color: #ffffff;
+    padding: 12px;
+    text-align: center;
+    font-weight: 600;
 }
 
-.visitor-card .card-title {
-  color: var(--fair-navy);
-  font-size: 1.35rem;
+
+/* =========================================
+   WELCOME SECTION
+========================================= */
+
+.welcome-section {
+    background: #ffffff;
+    border-bottom: 1px solid #e8ddce;
 }
 
-.visitor-card .card-text {
-  color: #4b5b70;
+.welcome-section h2,
+.section-heading h2 {
+    color: var(--fair-burgundy);
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin: 10px 0;
 }
 
-.information-section {
-  background: #f4ead8;
+.welcome-description {
+    max-width: 760px;
+    font-size: 1.05rem;
 }
 
-.visitor-accordion .accordion-item {
-  border: 1px solid #e6d9c6;
-  border-radius: 0.75rem !important;
-  overflow: hidden;
-  margin-bottom: 0.85rem;
-  box-shadow: 0 3px 12px rgba(23, 50, 77, 0.05);
+
+/* =========================================
+   PHOTO CAROUSEL
+========================================= */
+
+.carousel-section {
+    background: var(--fair-light);
 }
 
-.visitor-accordion .accordion-button {
-  color: var(--fair-navy);
-  background: #fff;
-  font-weight: 700;
-  padding: 1.2rem;
+.fair-carousel {
+    max-width: 950px;
+    margin: 0 auto;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(43, 33, 24, 0.18);
 }
 
-.visitor-accordion .accordion-button:not(.collapsed) {
-  color: #fff;
-  background: var(--fair-navy);
-  box-shadow: none;
+.carousel-image {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
 }
 
-.visitor-accordion .accordion-button:focus {
-  border-color: var(--fair-yellow);
-  box-shadow: 0 0 0 0.2rem rgba(247, 200, 75, 0.45);
+.carousel-caption {
+    background: rgba(43, 20, 20, 0.85);
+    border-radius: 8px;
+    padding: 15px;
+    bottom: 35px;
 }
 
-.visitor-accordion .accordion-button:not(.collapsed)::after {
-  filter: brightness(0) invert(1);
+.carousel-caption h3 {
+    font-size: 1.5rem;
 }
 
-.visitor-accordion .accordion-body {
-  background: #fff;
-  line-height: 1.75;
+.carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: none;
 }
 
-.fair-cta {
-  background: var(--fair-yellow);
-  color: var(--fair-navy);
-  border-radius: 1.25rem;
-  padding: clamp(2rem, 5vw, 3.5rem);
+
+/* =========================================
+   ATTRACTION CARDS
+========================================= */
+
+.attractions-section {
+    background: #ffffff;
 }
 
-.fair-cta h2 {
-  font-size: clamp(1.8rem, 4vw, 2.6rem);
+.attraction-card {
+    border: 1px solid #e2d8c8;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 5px 16px rgba(43, 33, 24, 0.08);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
 }
 
-.fair-footer {
-  background: var(--fair-navy);
-  color: #fff;
-  padding: 3rem 1rem;
+.attraction-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(43, 33, 24, 0.15);
 }
 
-.fair-footer a {
-  color: var(--fair-yellow);
-  text-underline-offset: 0.2em;
+.attraction-card .card-img-top {
+    height: 225px;
+    object-fit: cover;
 }
 
-.fair-footer hr {
-  border-color: #fff;
-  opacity: 0.25;
+.attraction-card .card-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
+
+.card-category {
+    color: var(--fair-burgundy);
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.attraction-card .card-title {
+    color: var(--fair-burgundy);
+    font-size: 1.35rem;
+}
+
+.attraction-card .card-text {
+    margin-bottom: 20px;
+}
+
+.btn-card {
+    margin-top: auto;
+    background: var(--fair-burgundy);
+    color: #ffffff;
+    border: 2px solid var(--fair-burgundy);
+}
+
+.btn-card:hover {
+    background: var(--fair-dark);
+    color: #ffffff;
+}
+
+
+/* =========================================
+   ENTERTAINMENT SECTION
+========================================= */
+
+.entertainment-section {
+    background:
+        linear-gradient(120deg, #7a1f1f, #591616);
+    color: #ffffff;
+}
+
+.entertainment-section h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    color: #ffffff;
+    margin: 10px 0;
+}
+
+.entertainment-section p {
+    max-width: 720px;
+    margin-bottom: 0;
+}
+
+.entertainment-section .section-label {
+    color: var(--fair-gold);
+}
+
+
+/* =========================================
+   VISITOR INFORMATION
+========================================= */
+
+.visitor-section {
+    background: var(--fair-cream);
+}
+
+.visit-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #e2d8c8;
+    border-top: 5px solid var(--fair-burgundy);
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(43, 33, 24, 0.08);
+}
+
+.visit-card h3 {
+    color: var(--fair-burgundy);
+    font-size: 1.6rem;
+}
+
+.visit-card h4 {
+    color: var(--fair-burgundy);
+    font-size: 1.2rem;
+}
+
+.visit-address {
+    font-weight: 600;
+}
+
+.visit-list {
+    padding-left: 22px;
+}
+
+.visit-list li {
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   BOOTSTRAP ACCORDION
+========================================= */
+
+.fair-accordion .accordion-item {
+    border: 1px solid #e2d8c8;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.fair-accordion .accordion-button {
+    background: #ffffff;
+    color: var(--fair-burgundy);
+    font-weight: 700;
+    font-size: 1.05rem;
+    padding: 20px;
+}
+
+.fair-accordion .accordion-button:not(.collapsed) {
+    background: var(--fair-burgundy);
+    color: #ffffff;
+    box-shadow: none;
+}
+
+.fair-accordion .accordion-button::after {
+    filter: none;
+}
+
+.fair-accordion .accordion-button:not(.collapsed)::after {
+    filter: brightness(0) invert(1);
+}
+
+.fair-accordion .accordion-button:focus {
+    border-color: var(--fair-gold);
+    box-shadow: 0 0 0 0.2rem rgba(214, 164, 76, 0.35);
+}
+
+.fair-accordion .accordion-body {
+    background: #ffffff;
+    padding: 22px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.site-footer {
+    background: #2b2118;
+    color: #ffffff;
+    padding: 30px 0;
+    border-top: 5px solid var(--fair-gold);
+    font-size: 0.9rem;
+}
+
+.footer-title {
+    font-family: "Playfair Display", Georgia, serif;
+    color: var(--fair-gold);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991.98px) {
+
+    .fair-navbar .navbar-nav {
+        padding-top: 12px;
+    }
+
+    .fair-navbar .nav-link {
+        padding: 10px !important;
+    }
+
+    .hero-image {
+        height: 300px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 575.98px) {
+
+    .site-header {
+        padding: 22px 0;
+    }
+
+    .brand {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo {
+        width: 90px;
+    }
+
+    .tagline {
+        font-size: 0.82rem;
+    }
+
+    .hero-section {
+        padding: 15px 0;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-image {
+        height: 240px;
+    }
+
+    .carousel-image {
+        height: 270px;
+    }
+
+    .carousel-caption {
+        bottom: 25px;
+        padding: 8px;
+    }
+
+    .carousel-caption h3 {
+        font-size: 1.1rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.8rem;
+        margin-bottom: 0;
+    }
+
+    .attraction-card .card-img-top {
+        height: 200px;
+    }
+
+    .visit-card {
+        padding: 20px;
+    }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
 
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
 }
