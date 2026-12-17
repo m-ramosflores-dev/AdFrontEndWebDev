@@ -2,182 +2,157 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Explore the Wisconsin State Fair homepage for attractions, fair food, agriculture exhibits, entertainment, and visitor information.">
+    <meta name="description" content="Explore the Wisconsin State Fair! Discover fair food, exciting rides, live entertainment, agriculture, and visitor information.">
 
     <title>Wisconsin State Fair | Homepage</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="page">
 
-    <div class="page-layout">
-
-        <header class="site-header" id="home">
+        <!-- HEADER GRID AREA -->
+        <header class="site-header">
 
             <div class="brand">
-                <span class="brand-icon" aria-hidden="true">🎡</span>
 
-                <div>
-                    <h1>WISCONSIN STATE FAIR</h1>
-                    <p>Big Fun. Great Food. Unforgettable Memories.</p>
+                <img src="Wi-State-Fair-Logo.png"
+                     alt="Wisconsin State Fair logo"
+                     class="logo">
+
+                <div class="brand-text">
+                    <h1>Wisconsin State Fair</h1>
+
+                    <p class="tagline">
+                        11 Days of Cream Puffs, Livestock, and Midway Lights
+                    </p>
                 </div>
+
             </div>
 
-            <div class="header-buttons">
-                <a href="#attractions" class="btn-fair">
+            <div class="header-links">
+                <a href="#attractions" class="quick-link">
                     Explore the Fair
                 </a>
 
-                <a href="#visitor-info" class="btn-outline-fair">
-                    Visitor Information
+                <a href="#visitor-info" class="quick-link">
+                    Plan Your Visit
                 </a>
             </div>
 
         </header>
 
-        <nav class="main-navigation" aria-label="Main navigation">
 
-            <a href="#home" class="nav-link active">Home</a>
-            <a href="#attractions" class="nav-link">Attractions</a>
-            <a href="#food" class="nav-link">Fair Food</a>
-            <a href="#entertainment" class="nav-link">Entertainment</a>
-            <a href="#visitor-info" class="nav-link">Visitor Info</a>
+        <!-- NAVIGATION GRID AREA -->
+        <nav class="site-nav" aria-label="Main navigation">
+
+            <a href="index.html" aria-current="page">Home</a>
+
+            <a href="schedule.html">Schedule</a>
+
+            <a href="https://wistatefair.com/fair/">
+                Tickets
+            </a>
+
+            <a href="#attractions">Attractions</a>
+
+            <a href="#visitor-info">Visitor Information</a>
 
         </nav>
 
-        <main class="main-content" id="main-content">
 
+        <!-- MAIN CONTENT GRID AREA -->
+        <main class="content">
+
+            <!-- HERO SECTION -->
             <section class="hero">
-                <img
-                    src="https://images.unsplash.com/photo-1513883049090-d0b7439799bf?auto=format&fit=crop&w=1600&q=85"
-                    alt="Colorful amusement park lights and festival atmosphere"
-                    class="hero-image">
 
-                <div class="hero-content">
+                <!-- Image source: Royalty-free image downloaded from Pexels.
+                     Replace fair-hero.jpg with your downloaded image. -->
 
-                    <span class="hero-label">
-                        Welcome to Wisconsin
-                    </span>
+                <img src="carnivalfair.jpeg"
+                     alt="Visitors enjoying the Wisconsin State Fair midway"
+                     class="hero-img">
 
-                    <h2>
-                        Big Fun. Great Food.
-                        <span>Unforgettable Memories.</span>
-                    </h2>
+                <div class="hero-text">
 
-                    <p>
-                        Experience the excitement of the Wisconsin State Fair!
-                        Discover thrilling attractions, delicious fair food,
-                        live entertainment, and memorable moments for the
-                        whole family.
+                    <p class="eyebrow">
+                        Welcome to the Wisconsin State Fair!
                     </p>
 
-                    <div class="hero-actions">
-                        <a href="#attractions" class="btn-fair">
-                            Explore the Fair
+                    <h2>Make Memories at the Fair</h2>
+
+                    <p>
+                        Celebrate Wisconsin traditions with delicious
+                        fair food, exciting rides, live entertainment,
+                        farm animals, and unforgettable family fun.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="https://wistatefair.com/fair/"
+                           class="ticket-btn">
+                            Get Your Tickets
                         </a>
 
-                        <a href="#visitor-info" class="btn-outline-fair">
-                            Plan Your Visit
+                        <a href="#attractions" class="outline-btn">
+                            Explore Attractions
                         </a>
+
                     </div>
 
                 </div>
 
             </section>
 
-            <section class="announcement" aria-label="Visitor announcement">
 
-                <div class="fair-alert">
-                    <strong>Plan Your Visit!</strong>
+            <!-- WELCOME SECTION -->
+            <section class="welcome">
 
-                    <p>
-                        Explore attractions, discover your favorite fair food,
-                        and find helpful visitor information before heading
-                        to the fair.
-                    </p>
-                </div>
+                <h2>Something for Everyone</h2>
+
+                <p>
+                    From the first cream puff to the final ride of
+                    the night, the Wisconsin State Fair brings together
+                    food, agriculture, entertainment, and community
+                    for a summer celebration.
+                </p>
 
             </section>
 
-            <section class="featured-section" id="attractions">
 
-                <div class="section-intro">
+            <!-- ATTRACTIONS SECTION -->
+            <section class="attractions" id="attractions">
 
-                    <span class="section-label">EXPLORE THE FAIR</span>
+                <h2>Explore the Fair</h2>
 
-                    <h2>Something for Everyone</h2>
+                <div class="card-row">
 
-                    <p>
-                        From exciting rides to traditional fair experiences,
-                        there is always something new to discover.
-                    </p>
+                    <!-- CARD ONE -->
+                    <article class="feature-card">
 
-                </div>
+                        <!-- Image source: Existing LP5 project image.
+                             StateFair_CreamPuffs6pk.jpg -->
 
-                <div class="attraction-cards">
-
-                    <article class="visitor-card card-featured">
-
-                        <div class="card-accent"></div>
-                        <img
-                            src="carnivalfair.jpeg"
-                            alt="Colorful festival lights and amusement attractions"
-                            class="card-image"
-                            loading="lazy">
+                        <img src="StateFair_CreamPuffs6pk.jpg"
+                             alt="Fresh Wisconsin State Fair cream puffs">
 
                         <div class="card-content">
 
-                            <span class="badge-fair">ADVENTURE</span>
-
-                            <h3>Carnival Rides</h3>
+                            <h3>Famous Fair Food</h3>
 
                             <p>
-                                Enjoy exciting rides, colorful midway
-                                attractions, and games for visitors
-                                of all ages.
+                                Enjoy Wisconsin favorites, fresh cream
+                                puffs, delicious treats, and food
+                                from the midway.
                             </p>
 
-                            <a href="#visitor-info" class="btn-fair">
-                                Plan Your Visit
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                    <article class="visitor-card">
-
-                        <div class="card-accent accent-coral"></div>
-                        <img
-                            src="StateFair_CreamPuffs6pk.jpg"
-                            alt="Cream puffs served at an outdoor festival"
-                            class="card-image"
-                            loading="lazy">
-
-                        <div class="card-content">
-
-                            <span class="badge-fair">FOOD &amp; DRINK</span>
-
-                            <h3 id="food">Fair Favorites</h3>
-
-                            <p>
-                                Treat yourself to Wisconsin favorites,
-                                sweet desserts, cream puffs, and
-                                classic fair snacks.
-                            </p>
-
-                            <a href="#visitor-info" class="btn-fair">
+                            <a href="https://wistatefair.com/fair/"
+                               class="card-link">
                                 Discover Fair Food
                             </a>
 
@@ -185,29 +160,58 @@
 
                     </article>
 
-                    <article class="visitor-card">
 
-                        <div class="card-accent accent-green"></div>
-                        <img
-                            src="livestock.jpg"
-                            alt="Green farmland and open fields representing Wisconsin agriculture"
-                            class="card-image"
-                            loading="lazy">
+                    <!-- CARD TWO -->
+                    <article class="feature-card">
+
+                        <!-- Image source: Royalty-free image downloaded
+                             from Unsplash. Replace fair-midway.jpg. -->
+
+                        <img src="carnivalfair.jpeg"
+                             alt="Crowds enjoying the Wisconsin State Fair midway">
 
                         <div class="card-content">
 
-                            <span class="badge-fair">AGRICULTURE</span>
+                            <h3>Rides and Midway Games</h3>
 
-                            <h3>Livestock &amp; Exhibits</h3>
+                            <p>
+                                Experience thrilling rides, carnival
+                                games, bright lights, and classic
+                                fair excitement.
+                            </p>
+
+                            <a href="https://wistatefair.com/fair/"
+                               class="card-link">
+                                Explore the Midway
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- CARD THREE -->
+                    <article class="feature-card">
+
+                        <!-- Image source: Existing LP5 project image.
+                             livestock.jpg -->
+
+                        <img src="livestock.jpg"
+                             alt="Dairy cattle displayed at the fair">
+
+                        <div class="card-content">
+
+                            <h3>Agriculture and Animals</h3>
 
                             <p>
                                 Discover Wisconsin agriculture,
-                                livestock exhibits, educational displays,
-                                and family activities.
+                                livestock exhibits, farm traditions,
+                                and 4-H projects.
                             </p>
 
-                            <a href="#visitor-info" class="btn-fair">
-                                Learn More
+                            <a href="https://wistatefair.com/fair/"
+                               class="card-link">
+                                Visit the Barns
                             </a>
 
                         </div>
@@ -217,200 +221,105 @@
                 </div>
 
             </section>
-            <section class="entertainment-section" id="entertainment">
 
-                <div class="entertainment-content">
 
-                    <span class="section-label">LIVE ENTERTAINMENT</span>
+            <!-- ENTERTAINMENT SECTION -->
+            <section class="entertainment">
 
-                    <h2>Feel the Excitement!</h2>
+                <h2>Entertainment All Day Long</h2>
 
-                    <p>
-                        Enjoy unforgettable performances, music,
-                        special events, and entertainment throughout
-                        the fairgrounds.
-                    </p>
+                <p>
+                    Enjoy live music, family shows, special performances,
+                    and exciting events throughout the fairgrounds.
+                    There is always something new to experience!
+                </p>
 
-                    <a href="#visitor-info" class="btn-fair">
-                        Explore the Fair
-                    </a>
-
-                </div>
-                <img
-                    src="concert.jpg"
-                    alt="Crowd enjoying a live outdoor music festival"
-                    loading="lazy">
-
-            </section>
-
-            <section class="visitor-guide">
-
-                <div class="section-intro">
-
-                    <span class="section-label">VISITOR GUIDE</span>
-
-                    <h2>Make the Most of Your Fair Day</h2>
-
-                    <p>
-                        A little planning can make your Wisconsin
-                        State Fair experience even better.
-                    </p>
-
-                </div>
-
-                <div class="visitor-tips">
-
-                    <article class="tip-item">
-                        <span aria-hidden="true">👟</span>
-                        <h3>Stay Comfortable</h3>
-                        <p>
-                            Wear comfortable walking shoes
-                            for a full day of fair fun.
-                        </p>
-                    </article>
-
-                    <article class="tip-item">
-                        <span aria-hidden="true">☀️</span>
-                        <h3>Be Prepared</h3>
-                        <p>
-                            Bring sunscreen and stay hydrated
-                            during your visit.
-                        </p>
-                    </article>
-
-                    <article class="tip-item">
-                        <span aria-hidden="true">🎟️</span>
-                        <h3>Plan Ahead</h3>
-                        <p>
-                            Check admission prices, parking,
-                            and schedules before arriving.
-                        </p>
-                    </article>
-
-                </div>
+                <a href="schedule.html" class="ticket-btn">
+                    View the Daily Schedule
+                </a>
 
             </section>
 
         </main>
 
+
+        <!-- SIDEBAR GRID AREA -->
         <aside class="sidebar" id="visitor-info">
 
-            <section class="sidebar-panel">
-
-                <span class="section-label">VISITOR GUIDE</span>
+            <section class="sidebar-section" id="tickets">
 
                 <h2>Plan Your Visit</h2>
 
                 <p>
-                    Get ready for an exciting day
-                    at Wisconsin State Fair Park.
+                    Get ready for a full day of Wisconsin State Fair fun.
+                    Check official ticket information and start
+                    planning your visit.
                 </p>
 
-                <ul class="sidebar-links">
-                    <li><a href="#attractions">Attractions &amp; Rides</a></li>
-                    <li><a href="#food">Food &amp; Dining</a></li>
-                    <li><a href="#entertainment">Live Entertainment</a></li>
-                    <li><a href="#footer">Visitor Information</a></li>
-                </ul>
-
-                <a href="https://wistatefair.com/"
-                   class="btn-fair sidebar-button"
-                   target="_blank"
-                   rel="noopener noreferrer">
+                <a href="https://wistatefair.com/fair/"
+                   class="ticket-btn">
                     Official Fair Website
-                    <span class="visually-hidden">(opens in a new tab)</span>
                 </a>
 
             </section>
 
-            <section class="sidebar-panel">
 
-                <h2>Fair Day Tips</h2>
+            <section class="sidebar-section">
 
-                <ul class="tips-list">
-                    <li>Wear comfortable walking shoes.</li>
-                    <li>Bring sunscreen for sunny days.</li>
-                    <li>Check the schedule before arriving.</li>
-                    <li>Stay hydrated throughout your visit.</li>
-                    <li>Bring your friends and family!</li>
+                <h3>Fair Location</h3>
+
+                <p>
+                    Wisconsin State Fair Park<br>
+                    640 S. 84th Street<br>
+                    West Allis, WI 53214
+                </p>
+
+            </section>
+
+
+            <section class="sidebar-section">
+
+                <h3>Parking and Directions</h3>
+
+                <p>
+                    Visit the official fair website for parking,
+                    entrance information, maps, and directions.
+                </p>
+
+                <a href="https://wistatefair.com/fair/">
+                    Plan Your Route
+                </a>
+
+            </section>
+
+
+            <section class="sidebar-section">
+
+                <h3>Don't Miss</h3>
+
+                <ul>
+                    <li>Famous Wisconsin cream puffs</li>
+                    <li>Live entertainment</li>
+                    <li>Livestock and farm exhibits</li>
+                    <li>Midway rides and games</li>
                 </ul>
-
-            </section>
-
-            <section class="sidebar-panel sidebar-highlight">
-
-                <span class="section-label">FAIR FAVORITES</span>
-
-                <h2>Something Delicious Awaits</h2>
-
-                <p>
-                    Discover Wisconsin favorites, sweet treats,
-                    classic snacks, and unique fair food.
-                </p>
-
-                <a href="#food" class="text-link">
-                    Explore Fair Food &rarr;
-                </a>
-
-            </section>
-
-            <section class="sidebar-panel">
-
-                <h2>Discover Wisconsin</h2>
-
-                <p>
-                    Celebrate Wisconsin traditions, agriculture,
-                    community, and summer fun.
-                </p>
-
-                <a href="#attractions" class="text-link">
-                    Explore the Fair &rarr;
-                </a>
 
             </section>
 
         </aside>
 
-        <footer class="site-footer" id="footer">
 
-            <div class="footer-top">
+        <!-- FOOTER GRID AREA -->
+        <footer class="site-footer">
 
-                <div class="footer-brand">
+            <p>
+                &copy; 2026 Wisconsin State Fair |
+                State Fair Park, West Allis
+            </p>
 
-                    <h2>WISCONSIN STATE FAIR</h2>
-
-                    <p>
-                        Big Fun. Great Food. Unforgettable Memories.
-                    </p>
-
-                </div>
-
-                <nav class="footer-links" aria-label="Footer navigation">
-
-                    <a href="#home">Home</a>
-                    <a href="#attractions">Attractions</a>
-                    <a href="#food">Fair Food</a>
-                    <a href="#entertainment">Entertainment</a>
-                    <a href="#visitor-info">Visitor Info</a>
-
-                </nav>
-
-            </div>
-
-            <hr>
-
-            <div class="footer-bottom">
-
-                <p>
-                    Celebrating Wisconsin traditions,
-                    community, agriculture, and fun.
-                </p>
-
-                <p>
-                    &copy; 2026 Wisconsin State Fair Homepage Project.
-                </p>
-
-            </div>
+            <p>
+                Celebrating Wisconsin traditions, food, and fun.
+            </p>
 
         </footer>
 
